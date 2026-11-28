@@ -21,7 +21,7 @@ Rendered target-site link flows, metadata length, consent behaviour, form recove
 
 Two targeted tests failed on the previous validator as expected. It accepted modified French HTML with unchanged review evidence and accepted a Luganda review record with no rendered digest. The corrected gate hashes the exact HTML bytes and compares them with the digest included in the reviewed record. The changed-page test also verifies that updating the HTML digest without new review evidence fails.
 
-The focused suite passed 36 tests, including English-only builds and the French, Kiswahili and Luganda approval fixtures. Skill contracts, routing with fixture lint, portable references, checkout size, the canonical i18n quick validator, source ingestion and the diff check each exited 0. The full-suite record above predates this focused follow-up. Content loaded from separate assets still requires release review.
+The focused suite passed 36 tests, including English-only builds and the French, Kiswahili and Luganda approval fixtures. Skill contracts, routing with fixture lint, portable references, checkout size, the canonical i18n quick validator, source ingestion and the diff check each exited 0. The full pytest rerun at product revision `327c5af` exited 1 with 265 passed, 21 failed and 9 skipped in 331.82 seconds. The remaining failures are the Windows worked-example failures described above. Content loaded from separate assets still requires release review.
 
 ## Reading budget
 
