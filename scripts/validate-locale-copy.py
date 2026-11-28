@@ -115,8 +115,9 @@ def validate(manifest, dist):
 
     for file in sorted(dist.rglob("*.html")):
         page = file.relative_to(dist).as_posix()
+        rendered = file.read_bytes()
         parser = PageLanguage()
-        parser.feed(file.read_text(encoding="utf-8"))
+        parser.feed(rendered.decode("utf-8"))
         tag = parser.value
         record = records.pop(page, None)
         prefix = page.split("/", 1)[0] if "/" in page else ""
@@ -129,6 +130,8 @@ def validate(manifest, dist):
         if record is None or record.get("locale") != tag:
             findings.append(f"{page}: no matching locale copy record for {tag}")
             continue
+        if record.get("rendered_sha256") != hashlib.sha256(rendered).hexdigest():
+            findings.append(f"{page}: rendered HTML does not match the review record")
         findings.extend(f"{page}: {finding}" for finding in check_record(record, tag))
     findings.extend(f"{page}: review has no rendered page" for page in sorted(records))
     return findings
@@ -154,7 +157,7 @@ def main():
         print(f"locale-copy: {finding}", file=sys.stderr)
     if findings:
         return 1
-    print("locale-copy: PASS (declared evidence and rendered locale coverage)")
+    print("locale-copy: PASS (review evidence and rendered HTML)")
     return 0
 
 

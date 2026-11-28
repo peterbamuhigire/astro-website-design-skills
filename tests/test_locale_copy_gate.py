@@ -12,12 +12,16 @@ GATE = ROOT / "scripts" / "validate-locale-copy.py"
 FIXTURES = ROOT / "fixtures" / "website-multilingual"
 
 
-def run_gate(tmp_path, tag, manifest=None, *, prefix=None):
+def render_html(tag, body=""):
+    return f'<html lang="{tag}"><body>{body}</body></html>'.encode("utf-8")
+
+
+def run_gate(tmp_path, tag, manifest=None, *, prefix=None, body=""):
     dist = tmp_path / "dist"
     manifest_path = tmp_path / "locale-copy.json"
     directory = dist / (tag if prefix is None else prefix)
     directory.mkdir(parents=True, exist_ok=True)
-    (directory / "index.html").write_text(f'<html lang="{tag}"></html>', encoding="utf-8")
+    (directory / "index.html").write_bytes(render_html(tag, body))
     if manifest is not None:
         manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
     return subprocess.run(
@@ -29,6 +33,7 @@ def run_gate(tmp_path, tag, manifest=None, *, prefix=None):
 def sample_record(tag, route):
     return {
         "page": f"{tag}/index.html", "locale": tag, "route": route,
+        "rendered_sha256": hashlib.sha256(render_html(tag)).hexdigest(),
         "brief": {
             "market": "Synthetic market", "reader": "Shop customer", "purpose": "Request a repair",
             "register": "Plain and respectful", "source_revision": "fixture-1",
@@ -63,6 +68,35 @@ def test_release_requires_native_route_and_current_review(tmp_path, tag, route):
     result = run_gate(tmp_path, tag, manifest)
     assert result.returncode == 1
     assert "missing or stale" in result.stderr
+
+
+def test_rendered_copy_cannot_change_after_native_review(tmp_path):
+    tag = "fr-RW"
+    record = sample_record(tag, "french-native-copy")
+    original_copy = "Choisissez une date."
+    revised_copy = "Votre réparation est confirmée."
+    record["rendered_sha256"] = hashlib.sha256(render_html(tag, original_copy)).hexdigest()
+    synthetic_review(record)
+    manifest = {"version": 1, "pages": [record]}
+    assert run_gate(tmp_path, tag, manifest, body=original_copy).returncode == 0
+
+    result = run_gate(tmp_path, tag, body=revised_copy)
+    assert result.returncode == 1
+    assert "rendered HTML does not match" in result.stderr
+
+    record["rendered_sha256"] = hashlib.sha256(render_html(tag, revised_copy)).hexdigest()
+    result = run_gate(tmp_path, tag, manifest, body=revised_copy)
+    assert result.returncode == 1
+    assert "missing or stale" in result.stderr
+
+
+def test_review_without_rendered_digest_is_incomplete(tmp_path):
+    record = sample_record("lg", "language-standards/luganda-native-copy")
+    del record["rendered_sha256"]
+    synthetic_review(record)
+    result = run_gate(tmp_path, "lg", {"version": 1, "pages": [record]})
+    assert result.returncode == 1
+    assert "rendered HTML does not match" in result.stderr
 
 
 @pytest.mark.parametrize("kind", ["form", "metadata", "cta", "consent", "navigation", "state"])

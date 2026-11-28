@@ -17,6 +17,12 @@ Read-only safety review covered copy instructions, both new references, the rele
 
 Rendered target-site link flows, metadata length, consent behaviour, form recovery, assistive use and search outcome are `NOT_ASSESSED` without a consuming build and market evidence.
 
+## Rendered artifact follow-up
+
+Two targeted tests failed on the previous validator as expected. It accepted modified French HTML with unchanged review evidence and accepted a Luganda review record with no rendered digest. The corrected gate hashes the exact HTML bytes and compares them with the digest included in the reviewed record. The changed-page test also verifies that updating the HTML digest without new review evidence fails.
+
+The focused suite passed 36 tests, including English-only builds and the French, Kiswahili and Luganda approval fixtures. Skill contracts, routing with fixture lint, portable references, checkout size, the canonical i18n quick validator, source ingestion and the diff check each exited 0. The full-suite record above predates this focused follow-up. Content loaded from separate assets still requires release review.
+
 ## Reading budget
 
 Counts use `o200k_base` from tiktoken 0.14.0 with LF-normalised content. Counts estimate prompt size and do not measure billed tokens.
@@ -38,6 +44,6 @@ Counts use `o200k_base` from tiktoken 0.14.0 with LF-normalised content. Counts 
 | Multilingual consistency reference | 1,008 | 977 |
 | Shared translation procedure | 0 | 541 |
 | Luganda draft route | 0 | 601 |
-| Release evidence reference | 0 | 540 |
+| Release evidence reference | 0 | 583 |
 
 The English startup router is 77 tokens smaller and remains within 32 KiB. The README exceeds 8,000 tokens if loaded in full; use its section routing. On-demand locale reading increased, so the changed skills did not meet a zero-growth token target.
