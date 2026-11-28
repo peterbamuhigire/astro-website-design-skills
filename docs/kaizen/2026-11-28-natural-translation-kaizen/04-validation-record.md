@@ -1,0 +1,43 @@
+# Validation record
+
+Run date 2026-11-28. Baseline and updated checks use the documented commands in [Contributing](../../../CONTRIBUTING.md). Normal-path and failure-path tests for the new release check use synthetic approvals only.
+
+| Check | Unchanged baseline | Updated observation |
+|---|---|---|
+| Registry | 1, missing category-count block in the router | 0 after restoring the block. Design-route scan passed. |
+| Checkout, skill contracts, search doctrine, source registers, portable references, source ingestion, vendored detector and slop pack | Each 0 | Each 0 |
+| Routing with fixture lint | 0, 41/44 top-ranked, 44/44 top-three | 0, 42/45 top-ranked, 45/45 top-three, 24/24 owned negatives |
+| Canonical per-skill validators and engine scanner | Each 0. Scanner 62/62 compliant. | Each 0, scanner 62/62 compliant. |
+| pytest | 1. 248 passed, 23 failed, 9 skipped. The two registry failures predate the change. The remaining failures exercised Bash scripts through a Windows WSL path incompatible with native checkout arguments. | Focused tests exit 0, 34 passed. Full rerun with explicit Git Bash recorded separately from the baseline invocation. |
+| Hook tests, standalone agent contract and accessibility-context test | Each 0. | Each 0 except the existing destructive Bash hook suite. With Git Bash first in PATH, it gives exit 1 and 60/61 pass because the `--no-force-with-lease` fixture is blocked by that invocation. Hook and test files are outside this change. |
+| Documentation drift | Captured through the documented pytest coverage. | 0, 637 Markdown files, dated-scope check `NOT_ASSESSED`. |
+| Plugin manifest generator check | Manifest already covered 62 active skills | 0, 62 skills. |
+
+Read-only safety review covered copy instructions, both new references, the release script, fixture and CI changes. The script reads local build HTML and the manifest, writes diagnostics to output and performs no network, process, credential or publication action. The CI step applies to the existing build artifact. Reviewer identities and actual matching of the manifest inventory to customer-visible strings still require release review.
+
+Rendered target-site link flows, metadata length, consent behaviour, form recovery, assistive use and search outcome are `NOT_ASSESSED` without a consuming build and market evidence.
+
+## Reading budget
+
+Counts use `o200k_base` from tiktoken 0.14.0 with LF-normalised content. Counts estimate prompt size and do not measure billed tokens.
+
+| File | Before | After |
+|---|---:|---:|
+| AGENTS.md | 6,680 | 6,603 |
+| CLAUDE.md | 172 | 172 |
+| README.md | 8,939 | 8,939 |
+| MEMORY.md | 5,331 | 5,331 |
+| .skills-engine/AGENTS-INTEGRATION.md | 137 | 137 |
+| .codex/model-policy.md | 520 | 520 |
+| rules/common/core.md | 458 | 458 |
+| i18n | 1,294 | 1,432 |
+| French Native Copy | 1,768 | 1,861 |
+| Swahili Native Copy | 1,774 | 1,846 |
+| Language Standards | 1,953 | 2,185 |
+| Website Builder | 3,553 | 3,622 |
+| Multilingual consistency reference | 1,008 | 977 |
+| Shared translation procedure | 0 | 541 |
+| Luganda draft route | 0 | 601 |
+| Release evidence reference | 0 | 540 |
+
+The English startup router is 77 tokens smaller and remains within 32 KiB. The README exceeds 8,000 tokens if loaded in full; use its section routing. On-demand locale reading increased, so the changed skills did not meet a zero-growth token target.

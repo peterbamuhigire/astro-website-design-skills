@@ -1,0 +1,7 @@
+# Experiment log
+
+1. Frozen trial used the existing skills. Native-copy routes were present for French and Kiswahili. The Luganda draft lacked a website-specific procedure. The reviewer observed meaning shifts in the Luganda booking action and price condition.
+2. Added a dedicated linked route under Language Standards. Retained the 62-skill catalogue. Initial routing check had 41 of 45 top-ranked fixtures, below the 92% floor. Added a specific Luganda drafting trigger to the owning entrypoint. The same suite then gave 42 of 45 top-ranked, 45 of 45 top-three and 24 of 24 owned negatives. Kept the threshold and existing fixtures.
+3. Added the locale release check to canonical website CI. Tested all three approved structural paths using synthetic metadata, rejected stale review and fixture-only review, rejected wrong routing and missing briefing, and verified placeholder failures for form, metadata, CTA, consent, navigation and state copy.
+4. Regenerated the registry in a scratch attempt. It altered unrelated historical entries, while the active catalogue and plugin manifest were already correct. Discarded those generated differences and retained the upstream metadata. Restored the required category counts in the router. The native-copy route is linked within an existing skill.
+5. Sent the working copy routes for fresh, isolated draft generation. Blind scores, held-out results and independent back-translation are tracked by the portfolio trial. No native reviewer was engaged.
