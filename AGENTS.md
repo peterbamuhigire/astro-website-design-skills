@@ -88,17 +88,14 @@ the central registry is `docs/engine-control-plane.json` in the dev engine, reso
 
 This repository is a portable skill library for building websites and related marketing assets.
 
-- In Claude Code, the repository is typically consumed as a skill library inside a client project.
-- In Codex, portable skills live under `skills/<category>/<skill-name>/SKILL.md` across 11 thematic categories (agency-ops, brand, build, commerce, content-copy, launch-ops, meta, orchestration, quality-gates, seo-search, ux-conversion).
+- Claude Code and Codex both consume portable skills at `skills/<category>/<skill-name>/SKILL.md`.
 - `SKILL.md` is the portable execution unit.
 - Detailed domain material belongs in `references/`.
 - Deterministic helpers belong in `scripts/`.
 
 Do not assume this repository must live under `.claude/skills/`. Resolve local skills by repository-relative paths such as `skills/orchestration/website-builder/SKILL.md` or `skills/build/design-system/SKILL.md`; resolve relocated design skills such as `sector-strategies` through `skills/manifest.yml` and the global engine-routing table. The repository root should contain project documentation plus `docs/`, `skills/`, and `projects/` where relevant; root-level operational directories such as `scripts/`, `templates/`, `tests/`, and `tools/` are not skills unless they contain their own `SKILL.md`.
 
-It teaches agents to build static websites from markdown content and assets; it is not a standalone application.
-
-It is referenced from the global engine-routing table in client website projects. Claude Code and Codex should resolve the local checkout and consume `skills/<category>/<skill-name>/SKILL.md` directly.
+Resolve the local checkout from the global engine-routing table in client projects. The library teaches static website delivery from Markdown and assets.
 
 The repository now operates as a portable agency system with explicit layers for:
 
@@ -131,6 +128,8 @@ Claude-specific projects may still point at this repository from their own confi
   allows. Move a date only after re-checking the source and recording the result.
 
 ## Routing
+
+Catalogue: **`agency-ops/`** (14), **`brand/`** (2), **`build/`** (6), **`commerce/`** (5), **`content-copy/`** (11), **`launch-ops/`** (4), **`meta/`** (3), **`orchestration/`** (6), **`quality-gates/`** (6), **`seo-search/`** (3), **`ux-conversion/`** (2).
 
 Use these skills as the default router:
 
@@ -166,7 +165,7 @@ Use these skills as the default router:
 
 Use these cross-cutting skills whenever their lens materially improves the output:
 
-- `language-standards`: Regional language and tone quality; owns the cross-language consistency policy and routes French and Kiswahili to their native-copy skills.
+- `language-standards`: Regional language and tone quality; owns the cross-language consistency policy and routes French and Kiswahili to their native-copy skills. For Luganda, follow the linked native-copy route in Language Standards. Keep all three as drafts pending named native review.
 - `french-native-copy`: Native-quality French copywriting execution. Mandatory for any French page, microcopy, email, or metadata; never produce French by raw translation.
 - `swahili-native-copy`: Native-quality Kiswahili copywriting execution. Mandatory for any Kiswahili page, microcopy, email, or metadata; never produce Kiswahili by raw translation.
 - `premium-commercial-writing`: Premium-fee-worthy commercial writing across website copy, landing pages, blogs, SEO/GEO pages, documents, and offer pages.
@@ -249,13 +248,7 @@ Cross-cutting skills such as `language-standards`, `content-writing`, and `chwez
 
 ## Current Agency Engine Layers
 
-The repository should be understood in five layers:
-
-1. Commercial layer: qualification, offers, proposals, proof positioning
-2. Strategy layer: discovery, strategy brief, trust architecture, page-goal mapping, search intent
-3. Build layer: design system, images, pages, SEO, and authority assets
-4. Launch layer: QA, deployment, rollback, observability, review windows
-5. Governance layer: role-based training, maintenance cadence, quality metrics, safety review, documentation hygiene
+The [agency delivery layers](docs/README.md#agency-delivery-layers) cover commercial work, strategy, build, launch and governance.
 
 ## Cross-Engine Handoffs
 
@@ -288,7 +281,7 @@ The repository should be understood in five layers:
 - `certification/` — operator programme (syllabus, exam bank, cohort records).
 - `docs/onboarding-validation/2026/report.md` — multi-operator validation.
 - `dashboards/quality-scorecard.md` — internal generated scorecard contract.
-- `docs/README.md` — index of reference documents and improvement records. The October 2026 kaizen evidence is in `docs/kaizen/2026-10-engine-kaizen/` and `docs/kaizen/2026-10-engine-kaizen-pass-2/`; open work is in the latter's `06-next-cycle.md`.
+- [Documentation index](docs/README.md) — reference documents, Kaizen evidence and open work.
 
 ## Public Authority (Phase 12)
 

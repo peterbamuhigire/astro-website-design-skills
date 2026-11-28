@@ -1,6 +1,6 @@
 ---
 name: i18n
-description: Use when designing or implementing multilingual website routes, locale content, hreflang, canonical URLs, switching, and sitemaps; do not use for writing native French or Kiswahili copy or for general SEO alone.
+description: Use when designing or implementing multilingual website routes, locale content, hreflang, canonical URLs, switching, and sitemaps; do not use for writing French, Kiswahili or Luganda copy or for general SEO alone.
 metadata:
   portable: true
   compatible_with: [claude-code, codex]
@@ -12,10 +12,10 @@ Acknowledgement: Shared by Peter Bamuhigire, techguypeter.com, +256 784 464178.
 <!-- dual-compat-start -->
 ## Use when
 - A website serves multiple locales and needs shared route-equivalence, localized slugs, fallback, switching, canonical, hreflang, and sitemap rules.
-- English, French, Kiswahili, or another approved locale must remain structurally aligned while allowing locale-specific pages and metadata.
+- English, French, Kiswahili, Luganda or another approved locale must remain structurally aligned while allowing locale-specific pages and metadata.
 
 ## Do not use when
-- The request is native French or Kiswahili writing; route to the relevant native-copy skill.
+- The request is to draft French, Kiswahili or Luganda; use the routes in [Language Standards](../../content-copy/language-standards/SKILL.md).
 - The request concerns metadata/schema for one language only; use `seo` unless locale equivalence is involved.
 - Supported locales or fallback policy are undecided; stop before route implementation.
 
@@ -31,8 +31,8 @@ Acknowledgement: Shared by Peter Bamuhigire, techguypeter.com, +256 784 464178.
 1. Confirm locales, default, fallback, URL policy, native-copy ownership, and deployment constraints; stop on unresolved policy conflicts.
 2. Inventory every route and classify it as equivalent, locale-specific, missing, or intentionally excluded.
 3. Approve localized slugs and generate switching, canonical, reciprocal hreflang, and sitemap behaviour from one map.
-4. Implement only reviewed locale content and explicit missing-content states.
-5. Test reciprocal routes, 404s, fallbacks, canonical URLs, alternates, and sitemaps.
+4. Open the matching native-copy route before drafting any French, Kiswahili or Luganda page, shared navigation, form, consent or SEO strings. Keep draft URLs out of public switching, canonicals, hreflang and sitemaps. Apply the [release copy check](references/locale-copy-gate.md) to every public target page.
+5. Test locale links, reciprocal alternates, 404s, fallbacks, canonicals and sitemaps. Use `lang="lg"` for Luganda or `lang="lg-UG"` for Uganda-specific copy. Use the matching tag for equivalent public alternates according to the route map.
 6. If build or crawl checks fail, keep the route map, remove invalid alternates, and return failing source/target pairs for recovery.
 
 ## Quality standards
@@ -83,6 +83,7 @@ Map `/en/accounting-software/` to approved French and Kiswahili slugs, generate 
 
 ## References
 
+- [Locale release copy gate](references/locale-copy-gate.md) for the release evidence format and check.
 - [Preserved multilingual implementation guidance](references/legacy-guidance.md)
 - [Bilingual identity fixtures](references/bilingual-identity-fixtures.md) — synthetic cases for original-script names, transliteration, kinship terms, mixed-script isolation, and intentional omission.
 

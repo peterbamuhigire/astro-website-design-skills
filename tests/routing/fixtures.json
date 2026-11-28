@@ -69,6 +69,13 @@
       "expected": "swahili-native-copy"
     },
     {
+      "id": "native-luganda",
+      "kind": "collision",
+      "prompt": "Draft Luganda web copy for Central Uganda with a translation brief and named native review",
+      "expected": "language-standards",
+      "forbidden_top1": ["i18n"]
+    },
+    {
       "id": "blog-research",
       "kind": "positive",
       "prompt": "Research and draft a cited long-form blog article with an editorial argument",

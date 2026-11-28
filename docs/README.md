@@ -4,6 +4,14 @@ This folder holds the engine's reference documents, its source registers and the
 
 Latest bounded update: [per-URL response evidence](continuous-improvement/2026-11-07-response-evidence.md), verified Google/RFC distinctions and audit limitations (7 November 2026).
 
+## Agency delivery layers
+
+1. Commercial work covers qualification, offers, proposals and proof positioning.
+2. Strategy covers discovery, the strategy brief, trust architecture, page goals and search intent.
+3. Build covers the design system, images, pages, SEO and authority assets.
+4. Launch covers quality assurance, deployment, rollback, observability and review windows.
+5. Governance covers role-based training, maintenance cadence, quality metrics, safety and documentation.
+
 ## Reference documents
 
 | Document | What it holds |
@@ -29,6 +37,7 @@ Latest bounded update: [per-URL response evidence](continuous-improvement/2026-1
 
 | Folder | What it holds |
 |---|---|
+| [Natural-translation Kaizen](kaizen/2026-11-28-natural-translation-kaizen/05-final-report.md) | French, Kiswahili and Luganda website trials, locale copy release checks and native review handoff. |
 | [`kaizen/2026-10-engine-kaizen-pass-2/`](kaizen/2026-10-engine-kaizen-pass-2/README.md) | The second October 2026 cycle (31 October): frozen baseline, backlog, experiments, validation, final report and the next-cycle file. Start with `05-final-report.md` and `06-next-cycle.md`. |
 | [`kaizen/2026-10-engine-kaizen/`](kaizen/2026-10-engine-kaizen/README.md) | The first October 2026 cycle (29 October), in the same seven files. |
 | [`kaizen/2026-10-readme-kaizen/`](kaizen/2026-10-readme-kaizen/readme-kaizen-record.md) | The scoped README kaizen of 31 October 2026: baseline metrics, what changed, checks and conventions for editing the README. It publishes no score. |

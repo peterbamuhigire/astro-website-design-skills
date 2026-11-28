@@ -54,6 +54,10 @@ def test_every_copy_route_names_a_skill_that_exists_or_says_none():
         names = re.findall(r"`([a-z0-9-]+)`", route)
         if names:
             assert all(name in SKILL_NAMES for name in names), (row[0], names)
+        elif row[0] == "Luganda":
+            target = re.search(r"\]\(([^)]+)\)", route)
+            assert target and (PACK.parent / target[1]).is_file()
+            assert "draft only" in route and "named native reviewer required" in route
         else:
             assert route.lower().startswith("none"), (row[0], route)
 

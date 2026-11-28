@@ -43,13 +43,13 @@ The reader is an educated professional with advanced Kiswahili comprehension. Th
 | Artefact | Source or provider | Required? | When missing |
 |---|---|---:|---|
 | Approved meaning, facts, and offer | Source copy, brief, or client notes | yes | Stop and request the missing source of truth. |
-| Target market: Tanzania, Kenya, or regional | Project brief | yes | Use respectful `Kiswahili sanifu` provisionally and flag localisation unresolved. |
-| Brand register and code-switching boundary | Brand owner | conditional | Default to respectful standard and avoid slang. |
+| Target market: Tanzania, Kenya, or regional | Project brief | yes | Stop drafting until the market and audience are confirmed. |
+| Brand register and code-switching boundary | Brand owner | yes | Stop drafting until the register is confirmed. |
 | Page goal, proof, SEO target, and constraints | Content/SEO owner | conditional | Preserve meaning and label search or conversion choices provisional. |
 
 ## Workflow
 
-1. Fix the market, audience, and register using [register and greetings](references/register-and-greetings.md).
+1. Confirm the brief from the [web translation workflow](../language-standards/references/web-translation-workflow.md). Fix the market, audience, and register using [register and greetings](references/register-and-greetings.md).
 2. Stop if the source meaning, time, price, or regulated claim is ambiguous.
 3. Write from meaning, not English order; handle loanwords through [loanwords and anglicisms](references/loanwords-and-anglicisms.md).
 4. Audit noun classes and agreement using [noun classes and concord](references/noun-classes-and-concord.md).
@@ -58,9 +58,11 @@ The reader is an educated professional with advanced Kiswahili comprehension. Th
 7. Localise numbers, dates, prices, opening hours, and the Swahili clock with [numbers, time, and dates](references/numbers-time-dates.md).
 8. Research search phrasing natively when network access and SEO scope allow.
 9. Run [the revision checklist](references/revision-checklist.md), including concord and meaning comparison.
-10. If competent native verification is unavailable, mark it `not assessed` and return a focused review brief.
+10. Read the target alone, then recheck claims, actions, placeholders and consent against the source. Apply the shared reviewer packet and keep the copy **DRAFT ? NOT ASSESSED: native review** until a named reviewer signs it.
 
 Recovery: repair meaning, concord, or register findings, then rerun the native-copy checklist.
+
+Test compact labels and error messages for agreement and exact actions. In Tanzania, official institutional usage supports *namba ya simu* as a candidate for a phone field. Confirm consent and repair terminology for the specific service.
 
 ## Quality Standards
 
@@ -114,13 +116,13 @@ Read access to source meaning and Kiswahili copy is required. Review defaults to
 
 ## Degraded Mode
 
-Without market context, network research, fonts/rendering, or a competent native review, return respectful provisional `Kiswahili sanifu` and name each unassessed dimension. Never treat unavailable native or visual verification as passed.
+If market or register is missing, request the decision. Record unavailable search, rendering or native review as unassessed. Keep unsigned copy in draft.
 
 ## Decision Rules
 
 | Choice | Action | Failure or risk avoided |
 |---|---|---|
-| Mixed or unspecified East African audience | Use respectful standard provisionally | Slang or country-specific exclusion |
+| Mixed market audience | Confirm the markets and use the approved standard register | Slang or country-specific exclusion |
 | Named market has established usage | Localise terminology and formats | Artificial textbook copy |
 | Youth-slang voice is explicitly approved | Define the exact boundary | Uncontrolled register drift |
 | Meaning, time, or claim is ambiguous | Stop and clarify | Material mistranslation |

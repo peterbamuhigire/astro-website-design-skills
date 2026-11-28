@@ -1,6 +1,6 @@
 ---
 name: language-standards
-description: Use when a multilingual website needs cross-language tone, terminology, locale ownership, and consistency rules; use `french-native-copy`, `swahili-native-copy`, or `east-african-english` for language-specific execution.
+description: Use when a multilingual website needs a translation brief, locale ownership or copy review, or when drafting Luganda web copy; route French, Kiswahili and East African English to their specialist skills.
 metadata:
   portable: true
   compatible_with:
@@ -11,7 +11,7 @@ metadata:
 # Language Standards
 Acknowledgement: Shared by Peter Bamuhigire, techguypeter.com, +256 784 464178.
 
-Govern meaning and tone across English, French, and Kiswahili while routing native writing to the language-specific skill.
+Govern meaning and tone across English, French, Kiswahili and Luganda. Use the [web translation workflow](references/web-translation-workflow.md) for all four and the [Luganda native-copy route](references/luganda-native-copy.md) for Luganda drafts.
 
 ## Target Audiences (Standard)
 
@@ -22,6 +22,7 @@ Every multilingual output from this engine targets these audiences. Do not devia
 | **English** | East Africa (Uganda, Kenya, Tanzania, Rwanda) | All English-speaking Africa and global English speakers | Advanced comprehension; educated professionals reading fluently in English (often L2/L3) | British-influenced East African professional English; clear, direct, respectful; globally readable |
 | **French** | DRC, Congo-Brazzaville, Burundi, Senegal, Mali, Côte d'Ivoire, Togo, Cameroon, Gabon, Madagascar | All francophone Africa (Bénin, Burkina Faso, Niger, Guinea, Djibouti, Comoros, Chad, Central African Republic) | Advanced comprehension; educated professionals reading fluently in French (often L2/L3) | Formal vous; francophone African professional French; never France-centric, never Québécois |
 | **Kiswahili** | Kenya, Tanzania, DR Congo | Uganda (limited), Rwanda, Burundi, Mozambique (Kiswahili speakers) | Advanced comprehension; educated professionals reading standard Kiswahili | Respectful Kiswahili sanifu; no slang, no Sheng, no regional dialect drift |
+| **Luganda** | Central Uganda | As approved in the brief | Readers who use Luganda for the task | Respectful, plain Luganda; choose address with the source owner |
 
 ### Rules
 1. **English must be globally readable.** An English speaker in London, Lagos, or Nairobi must understand every sentence. Use East African warmth and courtesy but avoid local slang or references only Ugandans would understand.
@@ -34,7 +35,8 @@ Every multilingual output from this engine targets these audiences. Do not devia
 ## Use When
 
 - A site needs a language policy, terminology register, or cross-language review.
-- English, French, and Kiswahili versions must communicate the same offer without literal translation.
+- Drafting Luganda web copy for Central Uganda with a named market, translation brief and native review.
+- English, French, Kiswahili and Luganda versions must communicate the same offer without literal translation.
 - Teams need to decide which content is shared and which is locale-specific.
 
 ## Do Not Use When
@@ -49,6 +51,7 @@ Every multilingual output from this engine targets these audiences. Do not devia
 |---|---|---:|---|
 | Approved source meaning and business facts | Content owner | yes | Stop comparison and identify the missing source of truth. |
 | Locale list, market, and audience per language | Project or research brief | yes | Do not assume France equals francophone Africa or that one Kiswahili register fits every market. |
+| Register and translation brief | Content owner | yes | Stop drafting the affected locale until the market, register and approved meaning are explicit. |
 | Brand voice and terminology | Brand owner | conditional | Create a provisional register and flag it for approval. |
 | Existing locale copy | Project files | conditional | Produce policy and handoff rules rather than a completed consistency audit. |
 
@@ -58,10 +61,10 @@ Every multilingual output from this engine targets these audiences. Do not devia
 2. Establish the source-of-truth meaning, facts, offer, proof, and CTA.
 3. Classify fields as shared, locale-adapted, or locale-specific using [multilingual rules](references/multilingual.md).
 4. Build a terminology register for brand names, services, regulated terms, dates, numbers, and currencies.
-5. Route execution to the matching native-copy skill; do not raw-translate the English structure.
+5. Route French to `french-native-copy`, Kiswahili to `swahili-native-copy` and Luganda to the linked route. For any of these locales, require the brief, target-only reread and final source check before implementation review.
 6. Compare versions for meaning, claim strength, omissions, CTA commitment, and tone rather than sentence symmetry.
 7. Stop and resolve any legal, commercial, or factual mismatch before release.
-8. If a native reviewer or locale evidence is unavailable, mark that locale provisional and return the exact review needed.
+8. Mark French, Kiswahili and Luganda **DRAFT — NOT ASSESSED: native review** until a named reviewer signs the exact copy. Return the reviewer packet from the linked workflow.
 
 Recovery: repair the source meaning or locale decision, then rerun the parity review across all affected languages.
 
@@ -70,7 +73,7 @@ Recovery: repair the source meaning or locale decision, then rerun the parity re
 - Every locale has a named market and language owner.
 - Facts, prices, dates, claim strength, and offer boundaries remain consistent unless localisation is approved.
 - Register and terminology remain consistent within each locale.
-- French and Kiswahili are authored natively rather than produced by raw translation.
+- French, Kiswahili and Luganda copy is drafted from approved meaning after routing to the named copy workflow.
 - Cross-language review records intentional differences and unresolved issues.
 
 ## Anti-Patterns
@@ -91,6 +94,9 @@ Recovery: repair the source meaning or locale decision, then rerun the parity re
 | Cross-language consistency review | Release owner | Material mismatches and intentional differences are recorded by locale. |
 
 ## References
+
+- [Web translation workflow](references/web-translation-workflow.md) for drafting, search and reviewer evidence.
+- [Luganda native-copy route](references/luganda-native-copy.md) for Central Uganda web drafts.
 
 - [Multilingual rules](references/multilingual.md) for shared and locale-specific policy.
 - [Advanced business English](references/business-english-advanced.md) for professional English decisions.
@@ -133,6 +139,7 @@ An English CTA says "Book a consultation". The French and Kiswahili writers may 
 
 - `french-native-copy` for French execution.
 - `swahili-native-copy` for Kiswahili execution.
+- [Luganda native-copy route](references/luganda-native-copy.md) for Luganda execution.
 - `east-african-english` for regional English execution.
 - `i18n` for technical locale architecture.
 ## English collocation and lexical-precision overlay

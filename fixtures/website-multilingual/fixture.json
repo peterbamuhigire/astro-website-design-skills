@@ -1,1 +1,8 @@
-{"id":"website-multilingual","expected":"pass","locales":["en","fr","sw"],"native_review_required":["fr","sw"],"checks":["hreflang","localized-slugs","locale-links","screenshots"]}
+{
+  "id": "website-multilingual",
+  "expected": "pass",
+  "locales": ["en", "fr", "sw", "lg"],
+  "native_review_required": ["fr", "sw", "lg"],
+  "checks": ["hreflang", "localized-slugs", "locale-links", "screenshots", "locale-copy"],
+  "release_evidence": "expected to fail with the fixture-only native-review record"
+}

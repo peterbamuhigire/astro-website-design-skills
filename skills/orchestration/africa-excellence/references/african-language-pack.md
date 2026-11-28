@@ -7,21 +7,20 @@ coverage against its audience.
 **Purpose**: Define the ten African languages the engine supports
 beyond "English + French", and the level of support each gets: font
 requirements, expansion ratios for layout and RTL rules for all ten, and
-a native-copy route for Kiswahili only.
+copy routes for Kiswahili and Luganda drafts.
 
 ## Language support
 
 A language is **first-class** in this engine only when a native-copy skill
 exists for it: English, French and Kiswahili (see `language-standards`).
-Every other language here is **layout-supported**: this pack gives its
-script, fonts, expansion ratio and direction rules, but the engine has no
-copy route for it. Copy in those languages needs a named native writer and
-a named native reviewer, and is never machine-translated.
+Luganda has a linked drafting route under Language Standards. For the
+remaining languages this pack covers layout, including script, fonts,
+expansion and direction. Their copy needs a named native writer and reviewer.
 
 | Language | Code | Script | Region | Copy route | Speakers (unsourced estimate, NOT_ASSESSED, do not quote) |
 |---|---|---|---|---|---|
 | Kiswahili | sw | Latin | East Africa (EAC) | `swahili-native-copy` | 200M |
-| Luganda | lg | Latin | Uganda | none; native writer and reviewer required | 10M |
+| Luganda | lg | Latin | Uganda | [Luganda web copy](../../../content-copy/language-standards/references/luganda-native-copy.md), draft only; named native reviewer required for release | 10M |
 | Amharic | am | Ethiopic (Ge'ez) | Ethiopia | none; native writer and reviewer required | 32M |
 | Yoruba | yo | Latin (with tone marks) | Nigeria, Benin, Togo | none; native writer and reviewer required | 45M |
 | Hausa | ha | Latin or Ajami (Arabic script) | Nigeria, Niger | none; native writer and reviewer required | 80M |

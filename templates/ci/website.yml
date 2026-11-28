@@ -128,6 +128,8 @@ jobs:
         with: { name: dist, path: dist }
       - name: title/description/og/hreflang audit
         run: bash $SKILLS_DIR/scripts/metadata-audit.sh dist
+      - name: Localised copy release evidence
+        run: python3 "$SKILLS_DIR/scripts/validate-locale-copy.py" dist --manifest locale-copy.json
 
   perf-gate:
     name: 7 · Performance gate

@@ -33,7 +33,7 @@ Own the end-to-end website delivery sequence and explicit handoffs between speci
 
 ## Workflow
 
-1. Validate scope, authority, languages, content, and assets.
+1. Validate scope, authority, languages, content, and assets. For French, Kiswahili or Luganda, use [Language Standards](../../content-copy/language-standards/SKILL.md) to activate the copy route and [i18n](../../build/i18n/SKILL.md) for the locale release check. Include shared components, metadata, forms and consent in that handoff.
 1a. If the brief includes a portal, SaaS, ecommerce, AI, integration, data,
     regulated workflow, or other non-trivial application behaviour, route the
     scope to `chwezi-sdlc-documentation` before page or feature commitments. Require signed

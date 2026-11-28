@@ -44,13 +44,13 @@ The reader is an educated professional with advanced French comprehension, often
 | Artefact | Source or provider | Required? | When missing |
 |---|---|---:|---|
 | Approved meaning, facts, and offer | Source copy, brief, or client notes | yes | Stop translation and request the missing source of truth. |
-| Francophone market and audience | Project brief | yes | Use neutral professional French provisionally and flag localisation unresolved. |
-| Register decision: `vous` or `tu` | Brand owner | conditional | Default to `vous` for commerce and services and record the assumption. |
+| Francophone market and audience | Project brief | yes | Stop drafting until the market and audience are confirmed. |
+| Register decision: `vous` or `tu` | Brand owner | yes | Stop drafting until the register is confirmed. |
 | Page goal, proof, SEO target, and constraints | Content/SEO owner | conditional | Preserve meaning; mark conversion and search choices provisional. |
 
 ## Workflow
 
-1. Fix the target market, audience, and `vous`/`tu` register using [register and address](references/register-and-address.md).
+1. Confirm the brief from the [web translation workflow](../language-standards/references/web-translation-workflow.md). Fix the target market, audience, and `vous`/`tu` register using [register and address](references/register-and-address.md).
 2. Stop if regulated, commercial, or factual source meaning is ambiguous.
 3. Write from intended meaning, then compare against the source facts; avoid word-for-word calques using [anglicisms to avoid](references/anglicisms-to-avoid.md).
 4. Audit agreement, articles, negation, pronouns, prepositions, tense, and mood with [grammar pitfalls](references/grammar-pitfalls.md).
@@ -58,9 +58,11 @@ The reader is an educated professional with advanced French comprehension, often
 6. Apply French punctuation, spacing, guillemets, dates, numbers, currency, and capitalisation from [typography and formatting](references/typography-and-formatting.md).
 7. Research search phrasing natively when network access and SEO scope allow; do not transpose English keywords.
 8. Run [the revision checklist](references/revision-checklist.md), including meaning comparison and register consistency.
-9. If native verification is unavailable, mark native quality `not assessed` and return a focused review brief.
+9. Read the target alone, then recheck claims, actions, placeholders and consent against the source. Apply the shared reviewer packet and keep the copy **DRAFT ? NOT ASSESSED: native review** until a named reviewer signs it.
 
 Recovery: repair meaning, register, or grammar findings, then rerun the native-copy checklist.
+
+For repair assessments in Rwanda, treat *diagnostic* as a candidate term and verify sector usage. Use a concrete action for phone errors, appointment links and opt-out copy. Where consecutive controls repeat the same availability adjective, shorten the second if the open-date restriction remains clear.
 
 ## Quality Standards
 
@@ -116,13 +118,13 @@ Read access to source meaning and French copy is required. Review defaults to re
 
 ## Degraded Mode
 
-Without market context, network research, fonts/rendering, or a competent native review, return neutral provisional French and name each unassessed dimension. Never turn unavailable native or visual verification into a pass.
+If market or register is missing, request the decision. Record unavailable search, rendering or native review as unassessed. Keep unsigned copy in draft.
 
 ## Decision Rules
 
 | Choice | Action | Failure or risk avoided |
 |---|---|---|
-| Professional commerce with no register choice | Use `vous` provisionally | Accidental over-familiarity |
+| Professional commerce with no register choice | Ask the owner to confirm `vous` before drafting | Accidental over-familiarity |
 | Youth or peer brand with approved voice | Use `tu` consistently | Register drift |
 | Market convention differs | Localise terminology and formats | France-centric copy |
 | Meaning or regulated claim is ambiguous | Stop and clarify | Material mistranslation |
