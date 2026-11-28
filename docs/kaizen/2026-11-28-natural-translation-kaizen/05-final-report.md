@@ -6,4 +6,6 @@ The engine has a Central Uganda Luganda draft route. French and Kiswahili still 
 
 Native review, first by locale: French `NOT_ASSESSED`, Kiswahili `NOT_ASSESSED`, Luganda `NOT_ASSESSED`. Reviewers needed are fluent native writers for Rwanda French, Tanzania Kiswahili and Central Uganda Luganda, each with website and service microcopy experience. No reviewer was engaged.
 
-See the [validation record](04-validation-record.md) and `blind-comparison.md` for the measured results. Private and community engines own separately authored language workflows. Any future consolidation of this duplicated decision logic belongs to the engine owner.
+See the [validation record](04-validation-record.md) and the [blind comparison](blind-comparison.md) for the measured results. Private and community engines own separately authored language workflows. Any future consolidation of this duplicated decision logic belongs to the engine owner.
+
+The independent blind comparison moved from 96.43 to 97.42 on 36 tuning pairs and tied at 96.03 on nine held-out pairs, model-assessed, not native review. For Luganda the twelve tuning pairs moved from 89.29 to 92.86 and the three held-out pairs tied at 88.10. This supports retaining the tested release gate and an explicitly provisional Luganda drafting route. It supplies no held-out evidence of more natural website wording. The current private reviewer packets include the same synthetic sources without exposing private engine doctrine here.

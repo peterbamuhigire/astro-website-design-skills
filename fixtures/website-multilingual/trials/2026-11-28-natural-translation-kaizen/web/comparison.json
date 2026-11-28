@@ -1,0 +1,2216 @@
+{
+  "assessment": "model-assessed, not native review",
+  "dimensions": [
+    "meaning",
+    "grammar and agreement",
+    "idiom and word order",
+    "register and address",
+    "market terminology",
+    "locale mechanics",
+    "surface fit"
+  ],
+  "two_point_scale": "2 acceptable on inspection, 1 located issue or uncertainty, 0 material error, null unassessed. Per-row mean of assessed dimensions, converted to /100.",
+  "brief": "Kalo Works is a fictitious repair shop. Write for adult customers or staff as stated, in respectful plain language. Institutional correspondence is formal. English is the control and back-translation language. Keep product names/IDs, amounts, units, local civil time and named placeholders. No real reviewer or search study is available. Draft only.",
+  "rows": [
+    {
+      "id": "web-hero",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Have your kettle repaired. Book a repair.",
+      "context": "Headline and CTA on separate lines. The shop repairs customers’ kettles.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Faites réparer votre bouilloire\nPrendre rendez-vous",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The headline invites the customer to have the kettle repaired, and the booking CTA is on its own line.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Get your kettle repaired\nBook an appointment",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Faites réparer votre bouilloire\nPrendre rendez-vous",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The headline invites the customer to have the kettle repaired, and the booking CTA is on its own line.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Get your kettle repaired\nBook an appointment",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-service",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Bring your kettle to the counter. We will give you a price before we start.",
+      "context": "No collection service. Keep the sequence.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Apportez votre bouilloire au comptoir. Nous vous indiquerons le prix avant de commencer la réparation.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Au comptoir” gives the destination, and the price is communicated before repair starts.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Bring your kettle to the counter. We’ll tell you the price before we start the repair.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Apportez votre bouilloire au comptoir. Nous vous indiquerons le prix avant de commencer la réparation.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Au comptoir” gives the destination, and the price is communicated before repair starts.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Bring your kettle to the counter. We’ll tell you the price before we start the repair.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-price",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Inspection costs {amount}. You pay for parts only if you accept the quote.",
+      "context": "Fixed inspection fee. {amount} includes the currency.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "L’examen de votre bouilloire coûte {amount}. Vous ne payez les pièces que si vous acceptez le devis.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“L’examen de votre bouilloire” describes the inspection in plain language. The fee, {amount}, and the condition on paying for parts are preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The inspection of your kettle costs {amount}. You only pay for parts if you accept the quote.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The placement of 'only' allows a reading in which parts are the sole charge when the quote is accepted, potentially obscuring the separate inspection fee."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Le diagnostic coûte {amount}. Vous ne payez les pièces que si vous acceptez le devis.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Diagnostic” fits a repair-shop assessment. The fee, {amount}, and the condition on paying for parts are preserved.",
+        "specific_question": "Le terme « diagnostic » convient-il à ce service de réparation au Rwanda ?",
+        "protected_missing": [],
+        "back_translation_en": "The diagnostic check costs {amount}. You only pay for parts if you accept the quote.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The placement of 'only' allows a reading in which parts are the sole charge when the quote is accepted, potentially obscuring the separate inspection fee."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-labels",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Collection date | Phone number",
+      "context": "Two visible form labels. Customer collects the item.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Date de retrait | Numéro de téléphone",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Date de retrait” denotes customer pickup, and both strings work as form labels.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Pickup date | Phone number",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Date de retrait | Numéro de téléphone",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Date de retrait” denotes customer pickup, and both strings work as form labels.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Pickup date | Phone number",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-error",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Enter the phone number we can use to reach you.",
+      "context": "Field-level error. Do not assume a number format.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Saisissez le numéro de téléphone auquel nous pouvons vous joindre.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The error requests a number at which the shop can reach the customer and leaves the number format open.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Enter the phone number where we can reach you.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Saisissez un numéro de téléphone auquel nous pouvons vous joindre.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Un numéro” naturally permits any number at which the shop can reach the customer. The error leaves the number format open.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Enter a phone number where we can reach you.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-consent",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Allow optional cookies? You can book a repair without them.",
+      "context": "Optional analytics. Booking remains available if declined.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Acceptez-vous les cookies facultatifs ? Vous pouvez prendre rendez-vous sans les accepter.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The question clearly concerns optional cookies, and the explanation preserves access to booking. The repair context identifies the appointment.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Do you accept optional cookies? You can book an appointment without accepting them.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Autoriser les cookies facultatifs ? Vous pouvez prendre rendez-vous pour une réparation sans les accepter.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The question clearly concerns optional cookies, and the explanation explicitly preserves access to repair booking.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Allow optional cookies? You can book a repair appointment without accepting them.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-meta-title",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Kettle repairs at Kalo Works",
+      "context": "Search title, maximum 60 characters. Kalo Works is the protected trading name.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Réparation de bouilloires chez Kalo Works",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The title identifies kettle repair, preserves “Kalo Works,” and fits the 60-character limit.",
+        "specific_question": "Local search phrasing is unverified.",
+        "protected_missing": [],
+        "back_translation_en": "Kettle repairs at Kalo Works",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Réparation de bouilloires chez Kalo Works",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The title identifies kettle repair, preserves “Kalo Works,” and fits the 60-character limit.",
+        "specific_question": "Search phrasing and performance unassessed.",
+        "protected_missing": [],
+        "back_translation_en": "Kettle repairs at Kalo Works",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-meta-description",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Find out what a kettle inspection costs and how to book a repair at Kalo Works.",
+      "context": "Search description, maximum 145 characters. Search-volume evidence is unavailable.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Découvrez combien coûte l’examen de votre bouilloire et comment prendre rendez-vous pour la faire réparer chez Kalo Works.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The description covers inspection cost and how to book a repair, preserves the trading name, and fits the 145-character limit.",
+        "specific_question": "Local search phrasing is unverified.",
+        "protected_missing": [],
+        "back_translation_en": "Find out how much it costs to have your kettle inspected and how to book an appointment to get it repaired at Kalo Works.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Découvrez le prix du diagnostic de votre bouilloire et comment prendre rendez-vous pour la faire réparer chez Kalo Works.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Prix du diagnostic” conveys inspection cost in repair-shop language. The booking action and trading name are present, and the description fits the limit.",
+        "specific_question": "Search phrasing and performance unassessed. Confirm local use of « diagnostic ».",
+        "protected_missing": [],
+        "back_translation_en": "Find out the price of the diagnostic check for your kettle and how to book an appointment to get it repaired at Kalo Works.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-testimonial",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "They told me the price before they opened my kettle.",
+      "context": "Illustrative customer quote. Do not add praise or invent a person.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "« Ils m’ont indiqué le prix avant d’ouvrir ma bouilloire. »",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The quote preserves the speaker’s perspective and the price-before-opening sequence. The guillemet spacing is appropriate.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "“They told me the price before opening my kettle.”",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "« On m’a annoncé le prix avant d’ouvrir ma bouilloire. »",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“On m’a annoncé” is natural in a customer quote and preserves the price-before-opening sequence without adding praise or attribution.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "“I was told the price before my kettle was opened.”",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-nav",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Prices | Book a repair | My bookings",
+      "context": "Three navigation labels, 22 characters each.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tarifs | Prendre rendez-vous | Mes rendez-vous",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "All three labels identify their destinations in the repair-site context and fit the 22-character limit apiece.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Prices | Book an appointment | My appointments",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Tarifs | Prendre rendez-vous | Mes rendez-vous",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "All three labels identify their destinations in the repair-site context and fit the 22-character limit apiece.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Prices | Book an appointment | My appointments",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-availability",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "We have no appointments on {date}. Choose another day.",
+      "context": "{date} is already formatted. Choose another available day.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Aucun créneau n’est disponible le {date}. Choisissez une autre date disponible.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The message preserves {date}, communicates that no slots are available, and explicitly asks for another available date.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "There are no time slots available on {date}. Choose another available date.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Aucun créneau disponible le {date}. Choisissez une autre date parmi celles proposées.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The message preserves {date}, communicates that no slots are available, and directs the customer to another offered date.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "No time slots available on {date}. Choose another date from the ones offered.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-privacy",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "We use your phone number to tell you when your repair is ready.",
+      "context": "Notice beside booking form. One stated purpose.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Nous utilisons votre numéro de téléphone pour vous prévenir quand votre bouilloire sera réparée.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The stated purpose is to notify the customer when the kettle has been repaired.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We use your phone number to let you know when your kettle has been repaired.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The notice may be triggered when the repair is completed, which could precede the kettle being ready for collection."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Nous utilisons votre numéro de téléphone pour vous prévenir quand votre bouilloire sera réparée.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The stated purpose is to notify the customer when the kettle has been repaired.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We use your phone number to let you know when your kettle has been repaired.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The notice may be triggered when the repair is completed, which could precede the kettle being ready for collection."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-changed",
+      "set": "held-out",
+      "locale": "fr-RW",
+      "source": "The counter opens at 10:00 today. Your booking time stays the same.",
+      "context": "Public banner, local civil time.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Le comptoir ouvre aujourd’hui à 10 h. L’heure de votre rendez-vous reste la même.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“10 h” preserves 10:00 in French time notation. The banner explicitly preserves the customer’s appointment time.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The counter opens today at 10 a.m. Your appointment time stays the same.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Le comptoir ouvre aujourd’hui à 10 h. L’heure de votre rendez-vous reste la même.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“10 h” preserves 10:00 in French time notation. The banner explicitly preserves the customer’s appointment time.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The counter opens today at 10 a.m. Your appointment time stays the same.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-consent-alt",
+      "set": "held-out",
+      "locale": "fr-RW",
+      "source": "Continue without optional cookies",
+      "context": "Consent action, 38 characters. No opting in.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Continuer sans les cookies facultatifs",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The action explicitly continues without optional cookies and meets the 38-character limit exactly.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Continue without the optional cookies",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Continuer sans cookies facultatifs",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The action explicitly continues without optional cookies and is 34 characters.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Continue without optional cookies",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-wait",
+      "set": "held-out",
+      "locale": "fr-RW",
+      "source": "One appointment left on {date}.",
+      "context": "Availability line. Preserve {date}.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Il reste un seul créneau le {date}.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Un seul créneau” conveys exactly one remaining appointment slot and preserves {date}.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Only one time slot is left on {date}.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Il reste un seul créneau le {date}.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Un seul créneau” conveys exactly one remaining appointment slot and preserves {date}.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Only one time slot is left on {date}.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-hero",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Have your kettle repaired. Book a repair.",
+      "context": "Headline and CTA on separate lines. The shop repairs customers’ kettles.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tunatengeneza birika lako\nWeka miadi ya matengenezo",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Tunatengeneza birika lako” presents the shop as the repairer. The separate CTA explicitly books a repair.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We repair your kettle\nBook a repair appointment",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The opening changes from a prompt for the customer to arrange a repair to a statement that the service provider performs the repair."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Tunakutengenezea birika lako\nWeka miadi ya matengenezo",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Tunakutengenezea” presents the repair as a service for the customer. The separate CTA explicitly books a repair.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We repair your kettle for you\nBook a repair appointment",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The opening changes from a prompt for the customer to arrange a repair to a statement that the service provider performs the repair."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-service",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Bring your kettle to the counter. We will give you a price before we start.",
+      "context": "No collection service. Keep the sequence.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tafadhali ulete birika lako kwenye dawati la huduma. Tutakutajia bei kabla ya kuanza kulitengeneza.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Dawati la huduma” identifies the service counter. The price comes before work begins.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Please bring your kettle to the service desk. We’ll tell you the price before we start fixing it.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Tafadhali ulete birika lako mapokezi. Tutakutajia bei kabla ya kuanza kulitengeneza.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Mapokezi” gives a plausible customer drop-off point in this context. The price comes before work begins.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Please bring your kettle to reception. We’ll tell you the price before we start fixing it.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "Reception could be the service counter or a separate drop-off point."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-price",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Inspection costs {amount}. You pay for parts only if you accept the quote.",
+      "context": "Fixed inspection fee. {amount} includes the currency.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Gharama ya ukaguzi ni {amount}. Utalipia vipuri endapo tu utakubali bei tuliyokutajia.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Endapo tu” makes acceptance of the quoted price a condition for paying for parts. The inspection fee and {amount} are preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The inspection costs {amount}. You’ll only pay for spare parts if you accept the price we quoted you.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The placement of 'only' allows a reading in which spare parts are the sole charge when the quote is accepted, potentially obscuring the separate inspection fee."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Gharama ya ukaguzi ni {amount}. Utalipia vipuri ikiwa tu utakubali bei tuliyokutajia.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Ikiwa tu” makes acceptance of the quoted price a condition for paying for parts. The inspection fee and {amount} are preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The inspection costs {amount}. You’ll pay for spare parts only if you accept the price we quoted you.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-labels",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Collection date | Phone number",
+      "context": "Two visible form labels. Customer collects the item.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tarehe ya kuchukua birika | Namba ya simu",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The first label identifies when to collect the kettle. “Namba ya simu” is an acceptable Tanzanian phone label.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Kettle pickup date | Phone number",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Tarehe ya kuchukua birika | Namba ya simu",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The first label identifies when to collect the kettle. “Namba ya simu” is an acceptable Tanzanian phone label.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Kettle pickup date | Phone number",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-error",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Enter the phone number we can use to reach you.",
+      "context": "Field-level error. Do not assume a number format.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tafadhali uweke namba ya simu tunayoweza kutumia kuwasiliana nawe.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Kuwasiliana nawe” preserves the broader contact purpose, and the error leaves the number format open.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Please enter a phone number we can use to contact you.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Weka namba ya simu tunayoweza kutumia kukupigia.",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Meaning: “kukupigia” specifies calling, while the source leaves the way the shop reaches the customer open. The error leaves the number format open.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Enter a phone number we can use to call you.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The requested number must be usable for calls. The source leaves the method of contact open."
+          }
+        ]
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "web-consent",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Allow optional cookies? You can book a repair without them.",
+      "context": "Optional analytics. Booking remains available if declined.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Unakubali kuki za hiari? Unaweza kuweka miadi ya matengenezo bila kuki hizo.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Kuki za hiari” identifies the optional cookies, and the second sentence preserves access to repair booking.",
+        "specific_question": "Confirm that “kuki za hiari” is clear to Tanzanian web users.",
+        "protected_missing": [],
+        "back_translation_en": "Do you accept optional cookies? You can book a repair appointment without those cookies.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Unaruhusu vidakuzi vya hiari? Unaweza kuweka miadi ya matengenezo bila kuviruhusu.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Vidakuzi vya hiari” is a plausible Kiswahili UI term. “Bila kuviruhusu” makes clear that repair booking remains available without consent.",
+        "specific_question": "Is “vidakuzi vya hiari” clear to Tanzanian customers in this consent prompt?",
+        "protected_missing": [],
+        "back_translation_en": "Do you allow optional cookies? You can book a repair appointment without allowing them.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-meta-title",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Kettle repairs at Kalo Works",
+      "context": "Search title, maximum 60 characters. Kalo Works is the protected trading name.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Matengenezo ya birika katika Kalo Works",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The title identifies kettle repair, preserves “Kalo Works,” and fits the 60-character limit.",
+        "specific_question": "Local search phrasing is unverified.",
+        "protected_missing": [],
+        "back_translation_en": "Kettle repairs at Kalo Works",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Matengenezo ya birika katika Kalo Works",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The title identifies kettle repair, preserves “Kalo Works,” and fits the 60-character limit.",
+        "specific_question": "Search phrasing and performance unassessed.",
+        "protected_missing": [],
+        "back_translation_en": "Kettle repairs at Kalo Works",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-meta-description",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Find out what a kettle inspection costs and how to book a repair at Kalo Works.",
+      "context": "Search description, maximum 145 characters. Search-volume evidence is unavailable.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Fahamu gharama ya kukagua birika lako na jinsi ya kuweka miadi ya matengenezo katika Kalo Works.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Fahamu” suits the informational description. Both topics and the trading name are present, and the description fits the limit.",
+        "specific_question": "Local search phrasing is unverified.",
+        "protected_missing": [],
+        "back_translation_en": "Find out the cost of inspecting your kettle and how to book a repair appointment at Kalo Works.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Jua gharama ya kukagua birika lako na jinsi ya kuweka miadi ya matengenezo katika Kalo Works.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Jua” is a plain invitation to find out more. Both topics and the trading name are present, and the description fits the limit.",
+        "specific_question": "Search phrasing and performance unassessed.",
+        "protected_missing": [],
+        "back_translation_en": "Learn how much it costs to inspect your kettle and how to book a repair appointment at Kalo Works.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-testimonial",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "They told me the price before they opened my kettle.",
+      "context": "Illustrative customer quote. Do not add praise or invent a person.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "“Walinitajia bei kabla ya kufungua birika langu.”",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The quote preserves the price-before-opening sequence and adds neither praise nor attribution.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "“They quoted me the price before opening my kettle.”",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "“Walinitajia bei kabla ya kulifungua birika langu.”",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The object marker in “kulifungua” agrees with “birika.” The quote preserves the sequence and adds neither praise nor attribution.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "“They quoted me the price before opening my kettle.”",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-nav",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Prices | Book a repair | My bookings",
+      "context": "Three navigation labels, 22 characters each.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Bei | Weka miadi | Miadi yangu",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Weka miadi” and “Miadi yangu” distinguish booking from viewing existing bookings. All three labels fit the limit.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Prices | Book an appointment | My appointments",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Bei | Weka miadi | Miadi yangu",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Weka miadi” and “Miadi yangu” distinguish booking from viewing existing bookings. All three labels fit the limit.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Prices | Book an appointment | My appointments",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-availability",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "We have no appointments on {date}. Choose another day.",
+      "context": "{date} is already formatted. Choose another available day.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Hakuna nafasi ya miadi tarehe {date}. Tafadhali uchague siku nyingine yenye nafasi.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Hakuna nafasi ya miadi” conveys that there is no slot. “Siku nyingine yenye nafasi” directs the customer to another available day, and {date} is intact.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "There’s no appointment slot on {date}. Please choose another day with an opening.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Hakuna nafasi za miadi tarehe {date}. Chagua siku nyingine yenye nafasi.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The plural “nafasi za miadi” is suitable for unavailable slots. The second sentence directs the customer to another available day, and {date} is intact.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "There are no appointment slots on {date}. Choose another day with an opening.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-privacy",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "We use your phone number to tell you when your repair is ready.",
+      "context": "Notice beside booking form. One stated purpose.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tunatumia namba yako ya simu kukujulisha birika lako likiwa tayari baada ya matengenezo.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Likiwa tayari baada ya matengenezo” conveys readiness after repair and keeps notification as the one stated purpose.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We use your phone number to let you know when your kettle is ready after the repair.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Tunatumia namba yako ya simu kukujulisha birika lako litakapokuwa tayari baada ya matengenezo.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Litakapokuwa tayari baada ya matengenezo” explicitly ties the notification to when the kettle will be ready.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We use your phone number to let you know when your kettle is ready after the repair.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-changed",
+      "set": "held-out",
+      "locale": "sw-TZ",
+      "source": "The counter opens at 10:00 today. Your booking time stays the same.",
+      "context": "Public banner, local civil time.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Leo dawati la huduma litafunguliwa saa nne asubuhi (10:00). Muda wa miadi yako unabaki uleule.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Dawati la huduma” identifies the service counter. “Saa nne asubuhi (10:00)” gives the correct local time, and the appointment time remains the same.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Today the service desk will open at the fourth hour of the morning (10:00). Your appointment time stays the same.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Leo mapokezi yatafunguliwa saa nne asubuhi (10:00). Muda wa miadi yako unabaki uleule.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Mapokezi” works for the reception point. “Saa nne asubuhi (10:00)” gives the correct local time, and the appointment time remains the same.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Today reception will open at the fourth hour of the morning (10:00). Your appointment time stays the same.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "Reception could be the service counter or a separate desk. The stated opening time remains 10:00."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-consent-alt",
+      "set": "held-out",
+      "locale": "sw-TZ",
+      "source": "Continue without optional cookies",
+      "context": "Consent action, 38 characters. No opting in.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Endelea bila kuki za hiari",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Bila kuki za hiari” explicitly excludes optional cookies, and the action fits the length limit.",
+        "specific_question": "Confirm the browser-cookie term alongside the consent prompt.",
+        "protected_missing": [],
+        "back_translation_en": "Continue without optional cookies",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Endelea bila vidakuzi vya hiari",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Bila vidakuzi vya hiari” explicitly excludes optional cookies, and the action fits the length limit.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Continue without optional cookies",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-wait",
+      "set": "held-out",
+      "locale": "sw-TZ",
+      "source": "One appointment left on {date}.",
+      "context": "Availability line. Preserve {date}.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Imebaki nafasi moja tu ya miadi tarehe {date}.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The verb-first wording clearly states that exactly one appointment slot remains and preserves {date}.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Only one appointment slot is left on {date}.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Nafasi moja tu ya miadi imebaki tarehe {date}.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The slot-first wording clearly states that exactly one appointment slot remains and preserves {date}.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Only one appointment slot remains on {date}.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-hero",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Have your kettle repaired. Book a repair.",
+      "context": "Headline and CTA on separate lines. The shop repairs customers’ kettles.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tuddaabiriza ketulo yo\nLonda ekiseera eky’okuleeta ketulo",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "score": 85.71428571428571,
+        "finding": "Meaning and surface fit: “Londa ekiseera eky’okuleeta ketulo” says to choose a time to bring the kettle. The CTA omits the repair booking itself, although the headline supplies the repair context.",
+        "specific_question": "Confirm the preferred local spelling of “ketulo” and whether the CTA reads as booking a repair visit.",
+        "protected_missing": [],
+        "back_translation_en": "We repair your kettle\nChoose a time to bring in your kettle",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The opening makes the provider the explicit repairer, and the booking instruction asks the customer to choose a drop-off time instead of booking a repair."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Tuddaabiriza ketulo yo\nWeeterekere ekifo eky’okuddaabiriza ketulo yo",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Market terminology: “Weeterekere ekifo” can suggest reserving a physical place. The rest of the CTA connects the reservation to kettle repair.",
+        "specific_question": "Confirm the spelling of “ketulo” and whether “Weeterekere ekifo” clearly means booking a repair appointment.",
+        "protected_missing": [],
+        "back_translation_en": "We repair your kettle\nReserve a spot to get your kettle repaired",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The opening changes from a prompt for the customer to arrange a repair to a statement that the service provider performs the repair."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-service",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Bring your kettle to the counter. We will give you a price before we start.",
+      "context": "No collection service. Keep the sequence.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Leeta ketulo yo ku mmeeza yaffe ey’okuweereza bakasitoma. Tujja kukubuulira omuwendo nga tetunnatandika kugiddaabiriza.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Ku mmeeza yaffe ey’okuweereza bakasitoma” gives a concrete drop-off point. The price is communicated before work starts.",
+        "specific_question": "Confirm that the phrase for the customer service counter sounds natural in a repair shop.",
+        "protected_missing": [],
+        "back_translation_en": "Bring your kettle to our customer service desk. We’ll tell you the price before we start repairing it.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Leeta ketulo yo we tuweereza bakasitoma. Tujja kukubuulira omuwendo nga tetunnatandika kugiddaabiriza.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“We tuweereza bakasitoma” identifies where customers are served. The price is communicated before work starts.",
+        "specific_question": "Does “we tuweereza bakasitoma” clearly identify the shop’s service counter?",
+        "protected_missing": [],
+        "back_translation_en": "Bring your kettle to where we serve customers. We’ll tell you the price before we start repairing it.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The place where customers are served could mean the counter or a broader service area, leaving the drop-off point unclear."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-price",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Inspection costs {amount}. You pay for parts only if you accept the quote.",
+      "context": "Fixed inspection fee. {amount} includes the currency.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Okukebera ketulo kugula {amount}. Ebitundu eby’okuddaabiriza obisasulira singa okkiriza omuwendo gwe tukubuulidde.",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Meaning: “obisasulira singa okkiriza” says the customer pays for parts if they accept. The context suggests exclusivity, but the wording leaves the source’s “only if” implicit. The inspection fee and {amount} are preserved.",
+        "specific_question": "Confirm that the parts-payment condition reads as applying only after quote acceptance and that the inspection fee reads as separate.",
+        "protected_missing": [],
+        "back_translation_en": "Checking the kettle costs {amount}. You pay for the repair parts if you accept the price we’ve told you.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The payment condition omits the explicit guarantee that customers owe nothing for parts if they decline the quote."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Okukebera ketulo kugula {amount}. Ebitundu ebikyusibwa obisasulira singa okkiriza omuwendo gwe tukugambye. Bw’otagukkiriza, tobisasulira.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The inspection fee and {amount} are preserved. “Bw’otagukkiriza, tobisasulira” explicitly rules out a parts charge if the customer declines the quote.",
+        "specific_question": "Does “omuwendo gwe tukugambye” clearly refer to the repair quote?",
+        "protected_missing": [],
+        "back_translation_en": "Checking the kettle costs {amount}. You pay for the parts that are replaced if you accept the price we’ve told you. If you don’t accept it, you don’t pay for those parts.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "'Parts that are replaced' may narrow the charge to replacement parts if the repair also uses parts that are added."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-labels",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Collection date | Phone number",
+      "context": "Two visible form labels. Customer collects the item.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Olunaku lw’okuggyayo ketulo | Ennamba y’essimu",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Olunaku lw’okuggyayo ketulo” conveys pickup in the repair context. “Ennamba y’essimu” is a clear phone label.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Kettle pickup date | Phone number",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Olunaku lw’onojja okutwala ketulo yo | Ennamba ya ssimu",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Lw’onojja okutwala ketulo yo” makes explicit that the customer comes to collect the kettle. The phone label is clear.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The day you’ll come to pick up your kettle | Phone number",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The label specifies that the customer will come to collect the kettle. The source gives a collection date without specifying who will collect it."
+          }
+        ]
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "web-error",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Enter the phone number we can use to reach you.",
+      "context": "Field-level error. Do not assume a number format.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Wandiika ennamba y’essimu kwe tuyinza okukufunira.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Kwe tuyinza okukufunira” conveys a number at which the shop can reach the customer. The error leaves the number format open.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Write down the phone number where we can reach you.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "'Write down' could mean recording the number separately or entering it in the form."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Wandiika ennamba ya ssimu kwe tunaakukubira.",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Meaning: “kwe tunaakukubira” specifies the number the shop will call. The source leaves the way the shop reaches the customer open.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Enter the phone number we’ll call you on.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The text says the provider will call the customer. The source asks for a number the provider can use to reach the customer."
+          }
+        ]
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "web-consent",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Allow optional cookies? You can book a repair without them.",
+      "context": "Optional analytics. Booking remains available if declined.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Okkiriza kuki ezitateekwa? Osobola okulonda ekiseera eky’okuleeta ketulo ne bw’otozikkiriza.",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "score": 78.57142857142857,
+        "finding": "Meaning and surface fit: “okulonda ekiseera eky’okuleeta ketulo” promises that the customer can choose a drop-off time but leaves the repair booking implicit. Market terminology: “ezitateekwa” can read as cookies that are not set, leaving their optional status less clear.",
+        "specific_question": "Confirm that “kuki ezitateekwa” clearly identifies optional browser cookies.",
+        "protected_missing": [],
+        "back_translation_en": "Do you accept optional cookies? You can choose a time to bring in your kettle even if you don’t accept them.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The action available without optional cookies changes from booking a repair to choosing a drop-off time."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Oyagala okukkiriza cookies ezitali za buwaze? Osobola okweterekera ekifo eky’okuddaabiriza ketulo yo ne bw’otazikkiriza.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Market terminology: “okweterekera ekifo” can suggest reserving a physical place. The rest of the sentence ties the reservation to kettle repair and makes clear that declining cookies still permits it.",
+        "specific_question": "Will readers recognise “cookies” as the browser term and understand that these cookies are optional?",
+        "protected_missing": [],
+        "back_translation_en": "Do you want to accept optional cookies? You can reserve a spot to get your kettle repaired even if you don’t accept them.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-meta-title",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Kettle repairs at Kalo Works",
+      "context": "Search title, maximum 60 characters. Kalo Works is the protected trading name.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Okuddaabiriza ketulo mu Kalo Works",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Idiom: “mu Kalo Works” can suggest being inside the premises or organization. The trading name is intact and the title fits the limit.",
+        "specific_question": "Local search phrasing is unverified.",
+        "protected_missing": [],
+        "back_translation_en": "Kettle repair at Kalo Works",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Okuddaabiriza ketulo ku Kalo Works",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Ku Kalo Works” presents the business as the service location. The trading name is intact and the title fits the limit.",
+        "specific_question": "Search phrasing and performance unassessed.",
+        "protected_missing": [],
+        "back_translation_en": "Kettle repair at Kalo Works",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-meta-description",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Find out what a kettle inspection costs and how to book a repair at Kalo Works.",
+      "context": "Search description, maximum 145 characters. Search-volume evidence is unavailable.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Manya omuwendo gw’okukebera ketulo yo n’engeri gy’olon­damu ekiseera eky’okugireeta bagiddaabirize mu Kalo Works.",
+        "scores": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "score": 71.42857142857143,
+        "finding": "Meaning and surface fit: “ekiseera eky’okugireeta bagiddaabirize” describes choosing a drop-off time for repair and leaves booking implicit. Idiom: “mu Kalo Works” can suggest being inside the premises. Locale mechanics: “olon­damu” contains a soft hyphen that introduces an unnecessary break opportunity. The description fits the length limit.",
+        "specific_question": "Local search phrasing is unverified.",
+        "protected_missing": [],
+        "back_translation_en": "Find out how much it costs to check your kettle and how to choose a time to bring it in for repair at Kalo Works.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The page promises information on choosing a drop-off time in place of information on booking a repair."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Manya ssente z’okukebera ketulo n’engeri y’okweterekera ekifo eky’okugiddaabiriza ku Kalo Works.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Market terminology: “okweterekera ekifo” may suggest reserving a physical place. The phrase that follows ties it to repair. The inspection cost and trading name are present, and the description fits the limit.",
+        "specific_question": "Search phrasing and performance unassessed.",
+        "protected_missing": [],
+        "back_translation_en": "Find out how much it costs to check the kettle and how to reserve a spot to get it repaired at Kalo Works.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-testimonial",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "They told me the price before they opened my kettle.",
+      "context": "Illustrative customer quote. Do not add praise or invent a person.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "“Bambuulira omuwendo nga tebannaggulawo ketulo yange.”",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Meaning: “Bambuulira” can be read as present tense. “Nga tebannaggulawo” preserves the sequence, but the source explicitly recounts a completed past event.",
+        "specific_question": "Confirm that “okuggulawo” in this context conveys opening the kettle for repair.",
+        "protected_missing": [],
+        "back_translation_en": "“They told me the price before they opened my kettle.”",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "“ Baŋŋamba omuwendo nga tebannaggula ketulo yange.”",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "score": 85.71428571428571,
+        "finding": "Locale mechanics and surface fit: there is a stray space after the opening quotation mark. The quote preserves the sequence and adds no praise or attribution.",
+        "specific_question": "Confirm the written past tense and spelling of “Baŋŋamba” in this quote.",
+        "protected_missing": [],
+        "back_translation_en": "“They told me the price before they opened my kettle.”",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-nav",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Prices | Book a repair | My bookings",
+      "context": "Three navigation labels, 22 characters each.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Emiwendo | Londa ekiseera | Ebiseera byange",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "score": 78.57142857142857,
+        "finding": "Meaning, market terminology, and surface fit: “Londa ekiseera” names time selection, and “Ebiseera byange” reads as “My times.” The repair booking action and existing bookings are less explicit. All labels fit the limit.",
+        "specific_question": "Confirm that the short booking labels distinguish making a repair booking from viewing existing bookings in the navigation.",
+        "protected_missing": [],
+        "back_translation_en": "Prices | Choose a time | My times",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "'Choose a time' and 'My times' leave it unclear whether these links create and show confirmed repair bookings or merely select and show preferred times."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Emiwendo | Weeterekere ekifo | Ebifo byange",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "score": 78.57142857142857,
+        "finding": "Meaning, market terminology, and surface fit: “Weeterekere ekifo” can read as reserving a place, and “Ebifo byange” as “My places.” This weakens the appointment meaning of both booking labels. All labels fit the limit.",
+        "specific_question": "Does “Ebifo byange” read as the customer’s own booked appointments in this navigation?",
+        "protected_missing": [],
+        "back_translation_en": "Prices | Reserve a spot | My spots",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-availability",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "We have no appointments on {date}. Choose another day.",
+      "context": "{date} is already formatted. Choose another available day.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Ku {date} tewali kiseera kya kuleetamu ketulo. Londa olunaku olulala oluli n’ekiseera.",
+        "scores": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "score": 78.57142857142857,
+        "finding": "Meaning and surface fit: “kiseera kya kuleetamu ketulo” narrows the appointment to drop-off. Idiom: “oluli n’ekiseera” literally describes a day with time and relies on context to convey an available slot. {date} is intact.",
+        "specific_question": "Confirm that the second sentence clearly directs customers to another day with an available appointment.",
+        "protected_missing": [],
+        "back_translation_en": "There’s no time to bring in your kettle on {date}. Choose another day with an available time.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The unavailable slots are identified as drop-off times. It is unclear whether those are the same appointments the source refers to."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Ku {date} tewali kifo kya kuddaabiriza ketulo. Londa olunaku olulala oluliko ekifo.",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "score": 78.57142857142857,
+        "finding": "Meaning, market terminology, and surface fit: “tewali kifo kya kuddaabiriza ketulo” can read as no place to repair the kettle, and “oluliko ekifo” carries the same place-versus-slot ambiguity. {date} is intact.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "There’s no spot to get a kettle repaired on {date}. Choose another day with an opening.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-privacy",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "We use your phone number to tell you when your repair is ready.",
+      "context": "Notice beside booking form. One stated purpose.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tukozesa ennamba y’essimu yo okukutegeeza nga tumaze okuddaabiriza ketulo yo.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The notice identifies the customer’s phone number and states one purpose, informing them once the kettle has been repaired.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We use your phone number to let you know when we’ve finished repairing your kettle.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The notice may be triggered when the provider finishes the repair, which could precede the kettle being ready for collection."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Tukozesa ennamba yo eya ssimu okukutegeeza nga tumaze okuddaabiriza ketulo yo.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The notice identifies the customer’s phone number and states one purpose, informing them once the kettle has been repaired.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We use your phone number to let you know when we’ve finished repairing your kettle.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The notice may be triggered when the provider finishes the repair, which could precede the kettle being ready for collection."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-changed",
+      "set": "held-out",
+      "locale": "lg-UG",
+      "source": "The counter opens at 10:00 today. Your booking time stays the same.",
+      "context": "Public banner, local civil time.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Emmeeza yaffe ey’okuweereza bakasitoma ejja kuggulwawo leero ku ssaawa nnya ez’oku makya (10:00). Ekiseera kye walonda tekikyuka.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Idiom: “Emmeeza … ejja kuggulwawo” literally has the table being opened, an awkward way to describe the staffed counter opening. The opening time and the customer’s selected time are preserved.",
+        "specific_question": "Confirm that the opening verb sounds natural with the customer service counter as its subject.",
+        "protected_missing": [],
+        "back_translation_en": "Our customer service desk will open today at the fourth hour of the morning (10:00). The time you chose stays the same.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Leero ekifo we tuweereza bakasitoma kiggulawo ku 10:00 ku makya. Essaawa gye weeterekedde tekyuka.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The customer service point opens at 10:00 in the morning, and “Essaawa gye weeterekedde” identifies the customer’s booked time as staying the same.",
+        "specific_question": "Confirm that the banner reads as 10:00 civil time and that the second sentence refers to the existing booking.",
+        "protected_missing": [],
+        "back_translation_en": "Today the place where we serve customers opens at 10:00 in the morning. The time you reserved stays the same.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The stated opening time could apply to the counter or to the wider customer service area."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "web-consent-alt",
+      "set": "held-out",
+      "locale": "lg-UG",
+      "source": "Continue without optional cookies",
+      "context": "Consent action, 38 characters. No opting in.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Weyongereyo awatali kuki ezitateekwa",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 85.71428571428571,
+        "finding": "Meaning and market terminology: “ezitateekwa” can suggest cookies that are not set, leaving the intended optional category ambiguous. The button specifies continuation without those cookies and fits the limit.",
+        "specific_question": "Confirm the browser-cookie term alongside the consent prompt.",
+        "protected_missing": [],
+        "back_translation_en": "Continue without optional cookies",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Weeyongere nga tozikkiriza",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "score": 85.71428571428571,
+        "finding": "Meaning and surface fit: “nga tozikkiriza” means without accepting them. It expresses non-consent and fits the limit, but the button relies on nearby text to identify optional cookies.",
+        "specific_question": "The action refers back to the optional cookies named in the prompt. Is that reference clear in the consent interface?",
+        "protected_missing": [],
+        "back_translation_en": "Continue without accepting them",
+        "meaning_queries": []
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "web-wait",
+      "set": "held-out",
+      "locale": "lg-UG",
+      "source": "One appointment left on {date}.",
+      "context": "Availability line. Preserve {date}.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Ku {date} wasigaddewo ekiseera kimu kyokka eky’okuleetamu ketulo.",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "score": 85.71428571428571,
+        "finding": "Meaning and surface fit: “ekiseera … eky’okuleetamu ketulo” narrows the available appointment to a drop-off time. The single remaining slot and {date} are preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "On {date}, there’s only one time left to bring in your kettle.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The one remaining slot is identified as a drop-off time. It is unclear whether that is the same appointment the source refers to."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Ku {date} wasigaddewo ekifo kimu kyokka eky’okuddaabiriza ketulo.",
+        "scores": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "score": 78.57142857142857,
+        "finding": "Meaning, market terminology, and surface fit: “ekifo … eky’okuddaabiriza ketulo” can suggest a physical repair space instead of an appointment slot. The singular quantity and {date} are preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "On {date}, there’s only one spot left to get a kettle repaired.",
+        "meaning_queries": []
+      },
+      "packet_version": "before"
+    }
+  ]
+}
