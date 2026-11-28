@@ -1,17 +1,15 @@
 # Website Skills Engine
 
-The Website Skills Engine is a library of agent skills for planning, writing, building, auditing, launching and maintaining static websites. It builds sites from markdown content and approved assets, and it works in Claude Code and Codex. Its 62 active skills cover eleven categories, and every release passes executable checks (scripts that run, not checklists).
-
-It is for website agencies, freelance developers, and in-house marketing and product teams. It pays particular attention to East African markets: constrained bandwidth, mobile money and local languages. Use it when you plan, write, build, audit, launch or maintain a site, or when you run a web agency.
+Website agencies, freelancers and in-house teams use these skills to plan, write, build, audit and maintain static sites in Claude Code or Codex. The engine builds from Markdown and approved assets, and runs executable release checks. Its East African workflows cover constrained bandwidth, mobile money and local languages.
 
 ## The short version
 
 ### At a glance
 
 - **62 skills** in 11 categories, each at `skills/<category>/<skill>/SKILL.md`.
-- **Three copy languages:** English, French and Kiswahili. French and Kiswahili have their own native-copy skills.
+- **Copy languages.** English is the default. French, Kiswahili and Luganda drafts require a named native reviewer for the market before release.
 - **Executable release gates:** performance, accessibility, security, visual QA, slop scan (a detector for banned fonts, gradients and filler copy) and post-deploy smoke checks. A gate never passes when it could not run.
-- **Routing:** the right skill is in the top three for 44 of 44 test prompts and first for 41. This is a lexical proxy (it matches words, not meaning), not live routing.
+- **Routing:** 45/45 lexical fixtures rank in the top three, 42 first (29 November 2026).
 - **Tests:** 280 of 280 pytest tests pass (pytest 9.2.0, Python 3.14.10, 2026-11-05).
 - **Audit score:** 62.9 of 100, against a cap of 65 and a target of 95. A score never overrides a blocked release gate.
 
@@ -67,6 +65,7 @@ Name the job in plain words and the router picks the skill. These twelve jobs ar
 | Turn approved copy and tokens into responsive pages | `page-builder` |
 | Add locale routes, language switching and hreflang | `i18n` |
 | Write French or Kiswahili that reads as native | `french-native-copy` or `swahili-native-copy` |
+| Draft Luganda for central Uganda | [Luganda copy and review](skills/content-copy/language-standards/references/luganda-native-copy.md) |
 | Research and draft a cited blog article | `blog-writer` |
 | Implement metadata, structured data and sitemaps | `seo` |
 | Check a site against WCAG 2.2 AA, the W3C accessibility guidelines | `accessibility-audit` |
@@ -107,7 +106,7 @@ The table is generated from `skills/*/*/SKILL.md` (62 files; no aliases or templ
 | `brand` | 2 | Brand strategy and brand storytelling |
 | `build` | 6 | Reference analysis, design systems, internationalisation, pages and image assets |
 | `commerce` | 5 | Store strategy, checkout, funnels, analytics and omnichannel retail |
-| `content-copy` | 11 | Page, blog, sales and long-form copy; voice; English, French and Kiswahili standards |
+| `content-copy` | 11 | Page, blog, sales and long-form copy; voice; English, French, Kiswahili and Luganda guidance |
 | `launch-ops` | 4 | Deployment, experimentation, measurement and observability |
 | `meta` | 3 | Skill writing, skill safety review and router documentation |
 | `orchestration` | 6 | End-to-end website delivery, experience mapping, premium, hospitality and African-market builds |
@@ -119,7 +118,7 @@ The table is generated from `skills/*/*/SKILL.md` (62 files; no aliases or templ
 ### What it produces
 
 - Strategy and positioning briefs, sitemaps and page specifications.
-- Website copy in English, French and Kiswahili.
+- Multilingual website copy. [Trials and review status](docs/kaizen/2026-11-28-natural-translation-kaizen/05-final-report.md)
 - Design tokens and component rules.
 - Production pages with structured data and analytics event maps.
 - Scaffolded multilingual static-site projects.
@@ -353,7 +352,7 @@ The 31 October start score is below the 29 October end score because the fresh l
 - **The accessibility gate crashed on every page (`e510d6b`).** The runner now creates an explicit browser context and page. `node --test tests/a11y-gate-context.test.mjs` passes 2 of 2. The earlier browser run is copied from the 29 October record, not repeated.
 - **The subresource integrity (SRI) check misread canonical links (`e85a746`, `ebce413`, `430ad66`).** `check-sri.sh` treated a canonical URL as an external asset. It now parses script and stylesheet assets and requires a correctly sized digest and `crossorigin`. Ten SRI tests.
 - **The metadata audit passed pages that fail WCAG (`0a28183`).** It now fails a missing `<html lang>`, a zoom-locking viewport, and a `maximum-scale` below 2. Eleven of 18 new tests failed on the old script; all 18 pass.
-- **The language pack claimed more than the engine can produce (`51931d2`).** "First-class" now requires a native-copy skill. Only Kiswahili has one; the other nine languages are layout-supported only. Speaker figures are labelled unsourced and `NOT_ASSESSED`.
+- **The language pack claimed more than the engine can produce (`51931d2`).** At that revision only Kiswahili had a native-copy skill. Nine other languages had layout support. Speaker figures are labelled unsourced and `NOT_ASSESSED`.
 - **The hero lint named logos as hero images (`f936529`).** Images of 64 px or less in both dimensions are no longer ranked. Warnings on the five-page example fell from 5 to 0.
 
 ### The vendored detector and new checks
